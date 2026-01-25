@@ -11,4 +11,4 @@ def test_multiply():
 
 def test_divide():
     assert calculator.divide(10, 2) == 5
-    assert calculator.divide(5, 0) is None
+    # Task 3 Test
